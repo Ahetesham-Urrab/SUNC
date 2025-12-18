@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+@font-face {
+    font-family: para;
+    src: url(../fonts/PPMori-Regular.otf);
+}
+
+@font-face {
+    font-family: main;
+    src: url(../fonts/669fd8b35e4b088ea9098940_BagossStandard-Regular.ttf);
+}
+
+@font-face {
+    font-family: main2;
+    src: url(../fonts/669fd8b238e8792f976e25c3_BagossStandard-Medium.ttf);
+}
+
+main {
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-video {
+    z-index: 1;
+}
+
+.hero-overlay {
+    z-index: 2;
+    background: linear-gradient(to right,
+            #f0fff4,
+            #d1fae5cc,
+            #bbf7d023,
+            #bbf7d000);
+}
+
+.hero-content {
+    z-index: 3 !important;
+}
+
+h1,h2,h3{
+    font-family: main !important;
+}
+h4{
+    font-family: main;
+    color: #89C63C !important;
+}
+p{
+    font-family: para;
+}
+a{
+    font-family: main;
+}
+button{
+    background-color: #89C63C;
+    font-family: main2 !important;
+}
+nav{
+    z-index: 999 !important;
+}
+h6{
+    font-family: main;
+    color: #010101  !important;
+}
